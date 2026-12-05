@@ -1,27 +1,29 @@
 ---
 legacySlug: "jrd-tata-sports-complex-jamshedpur-gates-parking-guide"
 title: "JRD Tata Sports Complex Jamshedpur: How to Reach & Entry"
-description: "JRD Tata Sports Complex, 'The Furnace': how to reach from Tatanagar, entry gates and match-day rules for Jamshedpur FC games."
+description: "JRD Tata Sports Complex ('The Furnace') in Jamshedpur: how to reach from Tatanagar, entry gates and match-day rules. No ISL 2026-27 matches are listed here."
 name: "JRD Tata Sports Complex"
 officialName: "JRD Tata Sports Complex"
 city: "Jamshedpur"
 state: "Jharkhand"
 country: "India"
-homeTeam: "Jamshedpur FC"
+homeTeam: "Jamshedpur FC (until ISL 2025-26)"
 published: 2026-05-10
-updated: 2026-09-27
+updated: 2026-12-05
 faqs:
+  - { q: "Is Jamshedpur FC playing in ISL 2026-27?", a: "Outlook India reports that the Tata Group transferred Jamshedpur FC's club rights to Churchill Brothers, and Jamshedpur FC is not among the 13 clubs in the 2026-27 season. The official ISL schedule lists no matches at this ground. Check the ISL site or the club for any update." }
+  - { q: "Are ISL matches played at JRD Tata Sports Complex this season?", a: "None are listed in Phase 1 of the 2026-27 ISL schedule. Churchill Brothers' home matches are listed at Fatorda Stadium in Goa." }
   - { q: "Which railway station is nearest to JRD Tata Sports Complex?", a: "Tatanagar Junction. From there, take a taxi or auto." }
 quick:
   - { q: "Nearest railway", a: "Tatanagar Junction", tone: info }
   - { q: "Entry gates", a: "Nine gates reported. Use the one on your ticket", tone: info }
-  - { q: "Home team", a: "Jamshedpur FC (ISL)", tone: info }
+  - { q: "ISL 2026-27", a: "No matches listed here. Jamshedpur FC is not among the 13 clubs", tone: no }
 ---
-The **JRD Tata Sports Complex** in Jamshedpur, Jharkhand, nicknamed “The Furnace” for its loud crowds, is home to **Jamshedpur FC** in the Indian Super League. It’s a multi-sport complex in the centre of the city. This guide covers how to get there, entry and match-day tips.
+The **JRD Tata Sports Complex** in Jamshedpur, Jharkhand, nicknamed “The Furnace” for its loud crowds, was home to **Jamshedpur FC** in the Indian Super League. For the 2026-27 season, Outlook India reports that the club's rights were transferred to Churchill Brothers, and the official ISL schedule lists no matches at this ground. It is a multi-sport complex in the centre of the city. This guide covers how to get there, entry and match-day tips for events held here.
 
 ## JRD Tata Sports Complex at a glance
 
-<table><tbody><tr><td><strong>Location</strong></td><td>Jamshedpur, Jharkhand</td></tr><tr><td><strong>Home team</strong></td><td>Jamshedpur FC (ISL)</td></tr><tr><td><strong>Nearest railway station</strong></td><td>Tatanagar Junction</td></tr><tr><td><strong>Entry gates</strong></td><td>Nine gates reported for supporters and media</td></tr></tbody></table>
+<table><tbody><tr><td><strong>Location</strong></td><td>Jamshedpur, Jharkhand</td></tr><tr><td><strong>Home team</strong></td><td>Jamshedpur FC until ISL 2025-26. No ISL 2026-27 matches listed here</td></tr><tr><td><strong>Nearest railway station</strong></td><td>Tatanagar Junction</td></tr><tr><td><strong>Entry gates</strong></td><td>Nine gates reported for supporters and media</td></tr></tbody></table>
 
 ## How to reach JRD Tata Sports Complex
 

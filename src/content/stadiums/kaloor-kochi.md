@@ -9,13 +9,14 @@ state: "Kerala"
 country: "India"
 homeTeam: "Kerala Blasters (ISL)"
 published: 2026-05-09
-updated: 2026-11-23
+updated: 2026-12-05
 faqs:
+  - { q: "When are Kerala Blasters' next home matches at Kaloor?", a: "The ISL schedule lists home matches at JLN Stadium, Kochi, on 6 December (5:00 PM), 10 December (5:00 PM), 14 December (7:30 PM) and 16 January (7:30 PM). Dates and times can change, so check the official ISL schedule." }
   - { q: "What is the PIN code of JLN Stadium, Kaloor?", a: "682017 (Kaloor, Kochi)." }
   - { q: "Is Kaloor Stadium the same as JLN Stadium?", a: "Yes. Kaloor Stadium is the common name for the Jawaharlal Nehru International Stadium in Kaloor, Kochi, and its Kochi Metro station is called JLN Stadium." }
   - { q: "Which metro station is nearest to Kaloor Stadium?", a: "JLN Stadium station on the Kochi Metro." }
   - { q: "Where can I park for a Kerala Blasters match?", a: "At the paid public parking on the Helipad Ground behind the stadium." }
-checked: 2026-11-01
+checked: 2026-12-05
 quick:
   - { q: "Nearest metro", a: "JLN Stadium station (Kochi Metro)", tone: info }
   - { q: "Public parking", a: "Paid parking reported at the Helipad Ground behind the stadium", tone: info }
@@ -36,6 +37,20 @@ Take **Kochi Metro** to **JLN Stadium** station, right by the stadium. On big ma
 <p class="ad-label">Advertisement</p>
 <ins class="adsbygoogle" style="display:block;text-align:center" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-7671942092105363" data-ad-slot="3491926864"></ins>
 </aside>
+
+## ISL 2026-27 home matches at JLN Stadium, Kochi
+
+Kerala Blasters' home matches in Phase 1 of the 2026-27 Indian Super League, as listed on the [official ISL schedule](https://isl.com.in/schedule/):
+
+| Date | Match | Kick-off |
+| --- | --- | --- |
+| 25 October | Kerala Blasters vs Mumbai City FC | 7:30 PM |
+| 6 December | Kerala Blasters vs Churchill Brothers | 5:00 PM |
+| 10 December | Kerala Blasters vs Sporting Club Delhi | 5:00 PM |
+| 14 December | Kerala Blasters vs Punjab FC | 7:30 PM |
+| 16 January | Kerala Blasters vs East Bengal FC | 7:30 PM |
+
+Phase 1 runs to 17 January 2027. We do not list later phases, because the schedule for them has not been published in the sources we checked. Times and dates can change, so confirm on the ISL site before you travel. Several kick-offs are at 5:00 PM, so allow time for the metro and security checks.
 
 ## Parking
 

@@ -9,8 +9,9 @@ state: "Assam"
 country: "India"
 homeTeam: "NorthEast United FC"
 published: 2026-05-09
-updated: 2026-09-27
+updated: 2026-12-05
 faqs:
+  - { q: "When does NorthEast United play next at Sarusajai Stadium?", a: "The last home match listed at Sarusajai in Phase 1 of ISL 2026-27 is on 6 December against Chennaiyin FC (7:30 PM). One NorthEast United home match was listed at Khuman Lampak Stadium in Imphal instead. Check the official ISL schedule for later phases." }
   - { q: "Where is the Indira Gandhi Athletic Stadium in Guwahati?", a: "In the Sarusajai Sports Complex at Lokhra, beside NH-37 on the southern edge of Guwahati." }
 quick:
   - { q: "Location", a: "Sarusajai Sports Complex, beside NH-37", tone: info }
@@ -33,6 +34,21 @@ The **Indira Gandhi Athletic Stadium**, also called **Sarusajai Stadium**, is in
 <p class="ad-label">Advertisement</p>
 <ins class="adsbygoogle" style="display:block;text-align:center" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-7671942092105363" data-ad-slot="3491926864"></ins>
 </aside>
+
+## ISL 2026-27 home matches at Sarusajai Stadium
+
+NorthEast United's Phase 1 home matches in the 2026-27 Indian Super League, as listed on the [official ISL schedule](https://isl.com.in/schedule/):
+
+| Date | Match | Kick-off |
+| --- | --- | --- |
+| 12 October | NorthEast United vs Mohun Bagan Super Giant | 7:30 PM |
+| 18 October | NorthEast United vs Kerala Blasters | 7:30 PM |
+| 30 October | NorthEast United vs Bengaluru FC | 7:30 PM |
+| 21 November | NorthEast United vs FC Goa | 7:30 PM |
+| 30 November | NorthEast United vs Punjab FC | 7:30 PM |
+| 6 December | NorthEast United vs Chennaiyin FC | 7:30 PM |
+
+One more NorthEast United home match, against Sporting Club Delhi on 24 November, was listed at Khuman Lampak Stadium in Imphal, not Guwahati. Phase 1 runs to 17 January 2027, and we do not list later phases because they are not published in the sources we checked. Confirm dates and venues on the ISL site before you travel.
 
 ## Parking and entry
 
