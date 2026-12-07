@@ -37,7 +37,7 @@ The **Indira Gandhi Athletic Stadium**, also called **Sarusajai Stadium**, is in
 
 ## ISL 2026-27 home matches at Sarusajai Stadium
 
-NorthEast United's Phase 1 home matches in the 2026-27 Indian Super League, as listed on the [official ISL schedule](https://isl.com.in/schedule/):
+NorthEast United's Phase 1 home matches in the 2026-27 Indian Super League, as listed in [Khel Now's Phase 1 fixture list](https://khelnow.com/football/indian-football-isl-2026-27-fixtures) and the independent fixtures site isl.com.in (which says it is not the league's official website):
 
 | Date | Match | Kick-off |
 | --- | --- | --- |
@@ -48,7 +48,9 @@ NorthEast United's Phase 1 home matches in the 2026-27 Indian Super League, as l
 | 30 November | NorthEast United vs Punjab FC | 7:30 PM |
 | 6 December | NorthEast United vs Chennaiyin FC | 7:30 PM |
 
-One more NorthEast United home match, against Sporting Club Delhi on 24 November, was listed at Khuman Lampak Stadium in Imphal, not Guwahati. Phase 1 runs to 17 January 2027, and we do not list later phases because they are not published in the sources we checked. Confirm dates and venues on the ISL site before you travel.
+One more NorthEast United home match, against Sporting Club Delhi on 24 November, was listed at Khuman Lampak Stadium in Imphal, not Guwahati. Phase 1 runs to 17 January 2027. The reports we read on Phase 2 (22 January to 18 April) do not list a NorthEast United home match in Guwahati, but they are partial, so confirm dates and venues with the club and the official ISL channels before you travel.
+
+For every club's home ground and the season dates, see our [ISL 2026-27 stadium guide](/blog/isl-2026-27-stadium-guide-home-grounds/).
 
 ## Parking and entry
 

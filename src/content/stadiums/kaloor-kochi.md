@@ -40,7 +40,7 @@ Take **Kochi Metro** to **JLN Stadium** station, right by the stadium. On big ma
 
 ## ISL 2026-27 home matches at JLN Stadium, Kochi
 
-Kerala Blasters' home matches in Phase 1 of the 2026-27 Indian Super League, as listed on the [official ISL schedule](https://isl.com.in/schedule/):
+Kerala Blasters' home matches in Phase 1 of the 2026-27 Indian Super League, as listed in [Khel Now's Phase 1 fixture list](https://khelnow.com/football/indian-football-isl-2026-27-fixtures) and the independent fixtures site isl.com.in (which says it is not the league's official website):
 
 | Date | Match | Kick-off |
 | --- | --- | --- |
@@ -50,7 +50,9 @@ Kerala Blasters' home matches in Phase 1 of the 2026-27 Indian Super League, as 
 | 14 December | Kerala Blasters vs Punjab FC | 7:30 PM |
 | 16 January | Kerala Blasters vs East Bengal FC | 7:30 PM |
 
-Phase 1 runs to 17 January 2027. We do not list later phases, because the schedule for them has not been published in the sources we checked. Times and dates can change, so confirm on the ISL site before you travel. Several kick-offs are at 5:00 PM, so allow time for the metro and security checks.
+Phase 1 runs to 17 January 2027. Phase 2, which starts on 22 January, has two Kerala Blasters home matches in Kochi according to [IANS via The Morung Express](https://www.morungexpress.com/isl-202627-announces-phase-2-fixtures-playoffs-to-begin-from-april-24): Mohun Bagan Super Giant on 23 January and Bengaluru FC on 18 March. That report does not name the stadium or give kick-off times, which are still to be announced. Times and dates can change, so confirm with the club and the official ISL channels before you travel. Several kick-offs are at 5:00 PM, so allow time for the metro and security checks.
+
+For every club's home ground and the season dates, see our [ISL 2026-27 stadium guide](/blog/isl-2026-27-stadium-guide-home-grounds/).
 
 ## Parking
 
