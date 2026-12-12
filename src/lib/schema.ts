@@ -1,4 +1,5 @@
 import { plain } from './md';
+import { SOCIAL } from './social';
 
 export const SITE = 'https://www.easyguideindia.in';
 export const ORG = {
@@ -7,6 +8,7 @@ export const ORG = {
   name: 'Easy Guide India',
   url: `${SITE}/`,
   publishingPrinciples: `${SITE}/how-we-check/`,
+  sameAs: SOCIAL.map((s) => s.url),
   logo: { '@type': 'ImageObject', url: `${SITE}/apple-touch-icon.png`, width: 180, height: 180 },
 };
 
