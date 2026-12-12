@@ -19,6 +19,8 @@ const { Content, headings } = await render(entry);
 const url = new URL(Astro.url.pathname, Astro.site).href;
 const fmt = (date: Date) => date.toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
 const isLegal = d.section === 'page';
+// End-of-guide ad only on long guides (700+ words of text).
+const isLong = (entry.body ?? '').replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length >= 700;
 const labels = { finance: 'IPL & finance', documents: 'Documents', railway: 'Railway', banking: 'Banking', blog: 'Guides', page: '' };
 const sectionLabel = labels[d.section];
 
@@ -46,6 +48,7 @@ const showToc = !isLegal && (headings.filter((h) => h.depth === 2).length > 2 ||
         <div class="prose-egi"><Content /></div>
         {!isLegal && <AdSlot kind="display" />}
         <Faq faqs={d.faqs} />
+        {!isLegal && isLong && <AdSlot kind="inarticle" />}
       </div>
       {showToc && (
         <aside class="hidden lg:block" aria-label="Contents">
